@@ -370,7 +370,41 @@
         </p>
 
         <div class="projects-grid projects-grid--featured">
-          <!-- Projeto 1: PortSwigger Labs (NOVO - 1º LUGAR) -->
+          <!-- Projeto 1: Karen (assistente de voz local) -->
+          <article class="project-card">
+            <div class="project-card__media">
+              <img
+                src="assets/Karen/readme.png"
+                alt="Print do README do projeto Karen — assistente de voz local em português"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__tags">
+              <span>PYTHON</span><span>FASTER-WHISPER</span><span>ONNX</span
+              ><span>EMBEDDINGS</span><span>KOKORO</span>
+            </div>
+            <h3 class="project-card__title">
+              Karen — Assistente de Voz Local em Português
+            </h3>
+            <p class="project-card__desc">
+              Assistente de voz executada localmente e ativada pela palavra
+              "Karen". Transcrição com Whisper, decomposição de comandos
+              compostos e classificação de intenção por embeddings, com fala via
+              Kokoro. Cria anotações e informa data/hora sem depender de API de
+              LLM.
+            </p>
+            <div class="project-card__actions">
+              <a
+                href="https://github.com/santosfabin/Karen"
+                class="btn btn--outline btn--sm"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="fab fa-github"></i> Código no GitHub</a
+              >
+            </div>
+          </article>
+
+          <!-- Projeto 2: PortSwigger Labs -->
           <article class="project-card">
             <div class="project-card__media">
               <img
@@ -404,7 +438,7 @@
             </div>
           </article>
 
-          <!-- Projeto 2: Garimpo (IA) -->
+          <!-- Projeto 3: Garimpo (IA) -->
           <article class="project-card">
             <div class="project-card__media">
               <img
@@ -437,37 +471,6 @@
             </div>
           </article>
 
-          <!-- Projeto 3: AssetCore -->
-          <article class="project-card">
-            <div class="project-card__media">
-              <div class="project-card__media-mark" aria-hidden="true">
-                <span class="project-card__media-mark-label">AssetCore</span>
-                <span class="project-card__media-mark-sub"
-                  >Arquitetura em Camadas · Express · PostgreSQL · Docker</span
-                >
-              </div>
-            </div>
-            <div class="project-card__tags">
-              <span>REACT</span><span>TYPESCRIPT</span><span>EXPRESS</span
-              ><span>POSTGRESQL</span><span>DOCKER</span>
-            </div>
-            <h3 class="project-card__title">AssetCore — Gestão de Ativos</h3>
-            <p class="project-card__desc">
-              Sistema full-stack para governança de inventário físico e lógico.
-              Back-end construído em arquitetura modular com separação de
-              responsabilidades (Controllers/Services/Repositories), validação
-              rigorosa de payloads e banco PostgreSQL conteinerizado.
-            </p>
-            <div class="project-card__actions">
-              <a
-                href="https://github.com/santosfabin/AssetCore"
-                class="btn btn--outline btn--sm"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><i class="fab fa-github"></i> Código no GitHub</a
-              >
-            </div>
-          </article>
         </div>
 
         <div id="panel-more-projects" class="projects-more" hidden>
@@ -476,6 +479,38 @@
               Experimentos e outros projetos
             </h3>
             <div class="projects-grid projects-grid--more">
+              <!-- AssetCore -->
+              <article class="project-card">
+                <div class="project-card__media">
+                  <div class="project-card__media-mark" aria-hidden="true">
+                    <span class="project-card__media-mark-label">AssetCore</span>
+                    <span class="project-card__media-mark-sub"
+                      >Arquitetura em Camadas · Express · PostgreSQL · Docker</span
+                    >
+                  </div>
+                </div>
+                <div class="project-card__tags">
+                  <span>REACT</span><span>TYPESCRIPT</span><span>EXPRESS</span
+                  ><span>POSTGRESQL</span><span>DOCKER</span>
+                </div>
+                <h3 class="project-card__title">AssetCore — Gestão de Ativos</h3>
+                <p class="project-card__desc">
+                  Sistema full-stack para governança de inventário físico e lógico.
+                  Back-end construído em arquitetura modular com separação de
+                  responsabilidades (Controllers/Services/Repositories), validação
+                  rigorosa de payloads e banco PostgreSQL conteinerizado.
+                </p>
+                <div class="project-card__actions">
+                  <a
+                    href="https://github.com/santosfabin/AssetCore"
+                    class="btn btn--outline btn--sm"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><i class="fab fa-github"></i> Código no GitHub</a
+                  >
+                </div>
+              </article>
+
               <!-- API Login -->
               <article class="project-card">
                 <div class="project-card__media">
