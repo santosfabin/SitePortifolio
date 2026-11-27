@@ -141,10 +141,22 @@
             aria-label="Read this page in English"
             title="English version"
           >
-            <svg class="lang-switch__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <svg
+              class="lang-switch__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
               <circle cx="12" cy="12" r="10" />
               <path d="M2 12h20" />
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              />
             </svg>
             <span>EN</span>
           </a>
@@ -387,11 +399,13 @@
               Karen — Assistente de Voz Local em Português
             </h3>
             <p class="project-card__desc">
-              Assistente de voz executada localmente e ativada pela palavra
-              "Karen". Transcrição com Whisper, decomposição de comandos
-              compostos e classificação de intenção por embeddings, com fala via
-              Kokoro. Cria anotações e informa data/hora sem depender de API de
-              LLM.
+              Assistente virtual de voz executado localmente e ativado pela
+              palavra "Karen". Usa Whisper para transcrição, decompõe comandos
+              compostos e classifica a intenção por embeddings, respondendo por
+              voz com Kokoro. Tem arquitetura extensível baseada em ferramentas:
+              para ganhar uma nova função, basta criar a ferramenta
+              correspondente.
+              Funciona sem depender de API de LLM.
             </p>
             <div class="project-card__actions">
               <a
@@ -470,7 +484,6 @@
               >
             </div>
           </article>
-
         </div>
 
         <div id="panel-more-projects" class="projects-more" hidden>
@@ -483,9 +496,12 @@
               <article class="project-card">
                 <div class="project-card__media">
                   <div class="project-card__media-mark" aria-hidden="true">
-                    <span class="project-card__media-mark-label">AssetCore</span>
+                    <span class="project-card__media-mark-label"
+                      >AssetCore</span
+                    >
                     <span class="project-card__media-mark-sub"
-                      >Arquitetura em Camadas · Express · PostgreSQL · Docker</span
+                      >Arquitetura em Camadas · Express · PostgreSQL ·
+                      Docker</span
                     >
                   </div>
                 </div>
@@ -493,12 +509,15 @@
                   <span>REACT</span><span>TYPESCRIPT</span><span>EXPRESS</span
                   ><span>POSTGRESQL</span><span>DOCKER</span>
                 </div>
-                <h3 class="project-card__title">AssetCore — Gestão de Ativos</h3>
+                <h3 class="project-card__title">
+                  AssetCore — Gestão de Ativos
+                </h3>
                 <p class="project-card__desc">
-                  Sistema full-stack para governança de inventário físico e lógico.
-                  Back-end construído em arquitetura modular com separação de
-                  responsabilidades (Controllers/Services/Repositories), validação
-                  rigorosa de payloads e banco PostgreSQL conteinerizado.
+                  Sistema full-stack para governança de inventário físico e
+                  lógico. Back-end construído em arquitetura modular com
+                  separação de responsabilidades
+                  (Controllers/Services/Repositories), validação rigorosa de
+                  payloads e banco PostgreSQL conteinerizado.
                 </p>
                 <div class="project-card__actions">
                   <a
